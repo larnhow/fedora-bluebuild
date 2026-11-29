@@ -23,10 +23,11 @@ modules:
         - distrobox
         - fish
         - libavcodec-freeworld
-        - keepassxc
+        # - keepassxc
         - steam-devices
         # - mise
         - niri
+        - steam
         # - xwayland-satellite
         # - swayidle
         # - swaylock
