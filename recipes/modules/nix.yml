@@ -17,3 +17,8 @@ modules:
     system:
       enabled:
         - nix-daemon
+
+  - type: script
+    snippets:
+      - "mkdir -p /nix"
+      - "mkdir -p /var/nix"

@@ -12,9 +12,11 @@ modules:
         title: Flathub (system)
       install: # system flatpaks we want all users to have and not remove
         - com.bitwarden.desktop
+        - com.brave.Browser
         - com.collaboraoffice.Office
         - com.discordapp.Discord
         - com.github.tchx84.Flatseal
+        - com.heroicgameslauncher.hgl
         - com.mikrotik.WinBox
         # - com.valvesoftware.Steam
         - com.vysp3r.ProtonPlus
@@ -27,4 +29,3 @@ modules:
         - org.fedoraproject.MediaWriter
         - org.mozilla.firefox
         - org.mozilla.thunderbird
-        - com.brave.Browser
