@@ -21,4 +21,4 @@ modules:
   - type: script
     snippets:
       - "mkdir -p /nix"
-      - "mkdir -p /var/nix"
+      - "mkdir -p /var/nix/store"
