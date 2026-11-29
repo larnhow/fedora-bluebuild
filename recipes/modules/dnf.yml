@@ -19,8 +19,10 @@ modules:
       install-weak-deps: true
       packages:
         - cascadia-mono-nf-fonts
-        # - chezmoi
+        - chezmoi
         - distrobox
+        - dnf
+        - fedora-repos-ostree
         - fish
         - libavcodec-freeworld
         # - steam-devices
