@@ -25,6 +25,7 @@ modules:
         - fedora-repos-ostree
         - fish
         - libavcodec-freeworld
+        - mise
         # - steam-devices
         - steam
     # remove:
