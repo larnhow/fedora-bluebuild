@@ -23,6 +23,7 @@ modules:
         - distrobox
         - dnf
         - fedora-repos-ostree
+        - ffmpegthumbnailer
         - fish
         - libavcodec-freeworld
         - mise
